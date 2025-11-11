@@ -1,0 +1,36 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <title>Ejercicio 1 - Notas</title>
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <link rel="stylesheet" href="{{ url_for('static', filename='estilos.css') }}">
+</head>
+<body>
+  <div class="form-container">
+    <h1>Formulario de Notas</h1>
+
+    <form action="{{ url_for('ejercicio1') }}" method="POST">
+      <label>Nota 1:</label>
+      <input type="number" name="nota1" min="10" max="70" required>
+
+      <label>Nota 2:</label>
+      <input type="number" name="nota2" min="10" max="70" required>
+
+      <label>Nota 3:</label>
+      <input type="number" name="nota3" min="10" max="70" required>
+
+      <label>Asistencia (%):</label>
+      <input type="number" name="asistencia" min="0" max="100" required>
+
+      <button type="submit">Enviar</button>
+    </form>
+
+    {% if error %}
+      <p class="reprobado">{{ error }}</p>
+    {% endif %}
+
+    <a href="{{ url_for('index') }}" class="btn-volver">Volver al Inicio</a>
+  </div>
+</body>
+</html>

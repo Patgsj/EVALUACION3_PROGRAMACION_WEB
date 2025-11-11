@@ -1,0 +1,23 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <title>Resultado Ejercicio 1</title>
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <link rel="stylesheet" href="{{ url_for('static', filename='estilos.css') }}">
+</head>
+<body>
+  <div class="form-container">
+    <h1>Resultado</h1>
+    <p>Promedio: {{ promedio }}</p>
+
+    {% if estado == 'APROBADO' %}
+      <p class="aprobado">{{ estado }}</p>
+    {% else %}
+      <p class="reprobado">{{ estado }}</p>
+    {% endif %}
+
+    <a href="{{ url_for('index') }}" class="btn-volver">Volver al Inicio</a>
+  </div>
+</body>
+</html>

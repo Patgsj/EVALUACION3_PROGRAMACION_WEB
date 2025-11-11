@@ -1,0 +1,4 @@
+Evaluación 3: Programación Web (Flask)
+Autor: Patricio Soto
+Docente: Alondra Stephanie Vásquez Pereira
+Repositorio GitHub: https://github.com/Patgsj/EVALUACION3_PROGRAMACION_WEB
